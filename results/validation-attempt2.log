@@ -1,0 +1,41 @@
+Validated concrete 0
+Validated concrete 1
+Validated concrete 2
+Validated concrete 3
+Validated concrete 4
+Validated concrete 5
+Validated concrete 6
+Validated concrete 7
+Validated energy 0
+Validated energy 1
+Validated energy 2
+Validated energy 3
+Validated energy 4
+Validated energy 5
+Validated energy 6
+Validated energy 7
+Validated airfoil 0
+Validated airfoil 1
+Validated airfoil 2
+Validated airfoil 3
+Validated airfoil 4
+Validated airfoil 5
+Validated airfoil 6
+Validated airfoil 7
+Validated yacht 0
+Validated yacht 1
+Validated yacht 2
+Validated yacht 3
+Validated yacht 4
+Validated yacht 5
+Validated yacht 6
+Validated yacht 7
+{
+  "state": "pass",
+  "original_datasets_reparsed": 4,
+  "models": 32,
+  "independent_tree_row_predictions": 1847808,
+  "independent_interval_cells": 205596,
+  "threshold_probabilities_checked": true,
+  "scope": "Independent original-data parsing, split checks, saved forest tree traversal, scales, residual CDF/order statistics, conformal ranks and intervals. No independent forest retraining."
+}

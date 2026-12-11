@@ -1,0 +1,9 @@
+{
+  "state": "pass",
+  "original_datasets_reparsed": 4,
+  "models": 32,
+  "independent_tree_row_predictions": 1847808,
+  "independent_interval_cells": 205596,
+  "threshold_probabilities_checked": true,
+  "scope": "Independent original-data parsing, split checks, saved forest tree traversal, scales, residual CDF/order statistics, conformal ranks and intervals. No independent forest retraining."
+}

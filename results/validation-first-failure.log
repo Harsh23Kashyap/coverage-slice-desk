@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/volodymyr-kuleshov/study/validate.py", line 75, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/volodymyr-kuleshov/study/validate.py", line 39, in main
+    model=json.loads((P/r['model_file']).read_text());assert len(model['trees'])==64;assert model['parameters']['min_samples_leaf']==5;tp=np.array([predict(t,x) for t in model['trees']]);tree_cells+=tp.size;mu=tp.sum(0)/64;floor=max(.05*float(np.std(y[tr])),1e-6);assert floor==r['scale_floor'];sigma=np.sqrt(((tp-mu)**2).sum(0)/64);sigma=np.maximum(sigma,floor);check(mu[ca],r['calibration_mean']);check(mu[te],r['test_mean']);check(sigma[ca],r['calibration_scale']);check(sigma[te],r['test_scale']);res=(y[ca]-mu[ca])/sigma[ca];global_scores=sorted(res.tolist());check(global_scores,r['global_scores']);group_scores={g:sorted(res[groups[ca]==g].tolist()) for g in [0,1]};assert r['fallback']=={str(g):len(group_scores[g])<20 for g in [0,1]}
+                                                                                                                                                                                                                                                                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/volodymyr-kuleshov/study/validate.py", line 6, in check
+    def check(a,b,tol=1e-9):assert np.allclose(a,b,atol=tol,rtol=1e-10),(np.max(abs(np.asarray(a)-np.asarray(b))),tol)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (0.216711463903124, 1e-09)

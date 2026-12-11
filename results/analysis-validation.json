@@ -1,0 +1,8 @@
+{
+  "state": "pass",
+  "independent_metric_rows": 32,
+  "four_arms_per_row": true,
+  "all_interval_coverage_group_coverage_and_widths": true,
+  "primary_paired_differences_and_dataset_means": true,
+  "registered_resampling_reconstructed": true
+}

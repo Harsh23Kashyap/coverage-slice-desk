@@ -1,0 +1,23 @@
+{
+  "state": "pass_scoped",
+  "dataset_split_selections": 32,
+  "interval_keyboard_home_end": [
+    10,
+    90
+  ],
+  "invalid_test_position_hides_case_disables_export": true,
+  "next_miss_recovers": true,
+  "zero_accepted_frequency_undefined": true,
+  "actual_export_source_row": 10,
+  "actual_export_intervals_match_saved": true,
+  "phone_width_equals_scroll_width": 390,
+  "console_errors": 0,
+  "gaps": [
+    "VoiceOver speech",
+    "Full contrast audit",
+    "Lighthouse",
+    "OS reduced motion"
+  ],
+  "real_404_hides_previous_results": true,
+  "restored_retry_recovers": true
+}

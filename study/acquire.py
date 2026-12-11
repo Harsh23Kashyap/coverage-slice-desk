@@ -12,6 +12,11 @@ def get(item):
    dest=folder/Path(entry.filename).name;body=z.read(entry);dest.write_bytes(body);files[dest.name]=hashlib.sha256(body).hexdigest()
  return name,{'url':url,'page':f'https://archive.ics.uci.edu/dataset/{id}/{slug}','doi':'https://doi.org/10.24432/'+doi,'creator':creator,'license':'CC BY 4.0','original_zip_sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'files':files}
 if __name__=='__main__':
+ (ROOT/'sources').mkdir(exist_ok=True)
+ if not (ROOT/'sources/calibrated-regression.pdf').exists():urllib.request.urlretrieve('https://proceedings.mlr.press/v80/kuleshov18a/kuleshov18a.pdf',ROOT/'sources/calibrated-regression.pdf')
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:manifest=dict(pool.map(get,ITEMS.items()))
  manifest['paper']={'url':'https://proceedings.mlr.press/v80/kuleshov18a/kuleshov18a.pdf','sha256':hashlib.sha256((ROOT/'sources/calibrated-regression.pdf').read_bytes()).hexdigest(),'pages':9,'text_lines_read':678,'complete_text_read':True,'plot_traces_digitized':False}
- (ROOT/'SOURCE_MANIFEST.json').write_text(json.dumps(manifest,indent=2)+'\n');print(json.dumps(manifest,indent=2))
+ existing=ROOT/'SOURCE_MANIFEST.json'
+ if existing.exists():assert manifest==json.loads(existing.read_text()),'Acquired source bytes differ from frozen manifest'
+ else:existing.write_text(json.dumps(manifest,indent=2)+'\n')
+ print(json.dumps(manifest,indent=2))
