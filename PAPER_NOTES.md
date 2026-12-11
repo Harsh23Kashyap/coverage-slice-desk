@@ -1,0 +1,9 @@
+# Reading record
+
+All 9 pages (678 layout-text lines), including formulas, discussion, tables, captions and references, of Kuleshov, Fenner and Ermon, ICML 2018, Accurate Uncertainties for Deep Learning Using Calibrated Regression, were read. Source: https://proceedings.mlr.press/v80/kuleshov18a.html. Plotted traces were not digitized. The newer 2025 arbitrary-sequence paper was identified and its opening browsed, not fully read or reproduced here.
+
+Equation 6 estimates the empirical distribution of probability-integral-transform scores. Algorithm 1 fits a monotone recalibration map; Section 3.4 also permits standardized residual features for nonprobabilistic models. This study uses that residual-feature route with a step empirical CDF and explicit generalized inverse. It does not run the original neural models, original experiments, inventory MDP or an author's source implementation. The paper page/PDF did not provide a code link; no external code is represented as the authors' implementation.
+
+The sufficient-data/i.i.d. and sharpness qualifications matter. Overall quantile-frequency calibration does not establish arbitrary subgroup-conditional reliability. Separate subgroup fits trade calibration sample size for specificity. The extension tests that tradeoff on four public engineering regression datasets using a held-out calibration set, a frozen base forest and feature-defined groups; it is not a new theoretical guarantee.
+
+The paper's experimental section reuses training data for calibration, whereas its methods recommend distinct data to reduce overfitting. This extension uses disjoint feature-identity groups across training/calibration/test. Exact repeated feature vectors stay together, but broader hull/building/test-campaign dependence can remain. This is not unseen-building/hull validation.
