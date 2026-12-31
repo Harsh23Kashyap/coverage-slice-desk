@@ -6,3 +6,16 @@
   .level input { width: 100%; min-width: 0; }
   .level output { min-width: 0; }
 }
+
+@media (max-width: 480px) {
+  h1, h2, h3 { overflow-wrap: anywhere; }
+  main > section, label { min-width: 0; }
+}
+
+@media (max-width: 480px) {
+  #case-output, .table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .case-controls { flex-wrap: wrap; }
+}
